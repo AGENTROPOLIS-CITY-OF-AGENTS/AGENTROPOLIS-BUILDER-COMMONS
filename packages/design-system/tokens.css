@@ -1,34 +1,37 @@
 :root {
   color-scheme: dark;
 
-  /* AGENTROPOLIS core */
-  --ag-obsidian-950: #040608;
-  --ag-obsidian-900: #080c10;
-  --ag-obsidian-800: #0d141a;
-  --ag-panel: rgba(9, 16, 22, 0.72);
-  --ag-panel-strong: rgba(8, 12, 16, 0.9);
-  --ag-border: rgba(88, 235, 255, 0.22);
+  /* AGENTROPOLIS core: HERMES CITY canon, locked Dec 3, 2026.
+     Obsidian is the world. Cyan is the intelligence. Red is the authority.
+     No violet, no pink, no amber, no gold, no grey. */
+  --ag-obsidian-950: #07090D;
+  --ag-obsidian-900: #080B10;
+  --ag-obsidian-800: #0B0E13;
+  --ag-panel: rgba(9, 11, 15, 0.72);
+  --ag-panel-strong: rgba(8, 11, 16, 0.9);
+  --ag-panel-2: #0B0E13;
+  --ag-border: rgba(0, 229, 255, 0.28);
+  --ag-border-soft: rgba(0, 229, 255, 0.14);
 
-  --ag-cyan: #34e8ff;
-  --ag-cyan-soft: #8ff4ff;
-  --ag-red: #ff3b3b;
-  --ag-red-hot: #ff205e;
-  --ag-lime: #9dff42;
-  --ag-pink: #ff35bf;
-  --ag-purple: #9a59ff;
+  --ag-cyan: #00E5FF;
+  --ag-cyan-soft: #4DEFFF;
+  --ag-cyan-dim: #54E9FF;
+  --ag-red: #FF2638;
+  --ag-red-hot: #FF5C6B;
+  --ag-red-tint: #FF8A94;
+  --ag-neon: #39FF7A;
 
-  --ag-text: #edfaff;
-  --ag-text-muted: #8ea9b4;
-  --ag-success: #6dffb1;
-  --ag-warning: #ffd166;
-  --ag-danger: #ff5d73;
+  --ag-text: #E8F6F8;
+  --ag-text-muted: #C9EFF7;
+  --ag-success: #39FF7A;
+  --ag-danger: #FF2638;
 
-  --ag-radius-sm: 10px;
-  --ag-radius-md: 18px;
-  --ag-radius-lg: 28px;
+  --ag-radius-sm: 6px;
+  --ag-radius-md: 10px;
+  --ag-radius-lg: 10px;
 
-  --ag-shadow-cyan: 0 0 32px rgba(52, 232, 255, 0.16);
-  --ag-shadow-red: 0 0 32px rgba(255, 59, 59, 0.14);
+  --ag-shadow-cyan: 0 0 32px rgba(0, 229, 255, 0.16);
+  --ag-shadow-red: 0 0 32px rgba(255, 38, 56, 0.14);
 
   --ag-space-1: 0.25rem;
   --ag-space-2: 0.5rem;
@@ -38,7 +41,7 @@
   --ag-space-8: 2rem;
   --ag-space-12: 3rem;
 
-  --ag-font-display: "Space Grotesk", "Inter", system-ui, sans-serif;
-  --ag-font-ui: "Inter", system-ui, sans-serif;
-  --ag-font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  --ag-font-display: "Orbitron", "Rajdhani", system-ui, sans-serif;
+  --ag-font-ui: "Rajdhani", system-ui, sans-serif;
+  --ag-font-mono: "Share Tech Mono", ui-monospace, monospace;
 }
